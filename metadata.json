@@ -1,0 +1,6 @@
+{
+  "name": "Digital Services Portfolio",
+  "description": "A modern one-page portfolio for a digital skills student offering flyer design, promotional videos, and web design to local businesses in Ghana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
